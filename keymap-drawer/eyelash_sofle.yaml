@@ -506,8 +506,8 @@ layers:
   - M
   - {t: ',', s: <}
   - {t: ., s: '>'}
-  - {t: \, s: '|'}
   - {t: /, s: '?'}
+  - {t: \, s: '|'}
   - $$mdi:volume-off$$
   - gaming fn
   - $$mdi:apple-keyboard-option$$
